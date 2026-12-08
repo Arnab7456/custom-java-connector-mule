@@ -5,8 +5,8 @@ Specification-Title: Custom-mule-app Extension
 Specification-Version: 1.0
 Specification-Vendor: MuleSoft, Inc.
 Implementation-Title: Custom-mule-app Extension
-Implementation-Version: 1.0.0
+Implementation-Version: 1.0.3
 Implementation-Vendor: MuleSoft, Inc.
-Build-Date: 2026-12-08-18:49:57
+Build-Date: 2026-12-08-19:56:16
 Target-Java-Release-Version: 17
 

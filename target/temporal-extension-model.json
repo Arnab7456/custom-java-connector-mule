@@ -1,7 +1,7 @@
 {
   "name": "Custom-mule-app",
   "description": "",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "vendor": "Mulesoft",
   "supportedJavaVersions": [
     "17"
@@ -11,7 +11,7 @@
     "prefix": "custom-mule-app",
     "namespace": "http://www.mulesoft.org/schema/mule/custom-mule-app",
     "schemaLocation": "http://www.mulesoft.org/schema/mule/custom-mule-app/current/mule-custom-mule-app.xsd",
-    "schemaVersion": "1.0.0",
+    "schemaVersion": "1.0.3",
     "xsdFileName": "mule-custom-mule-app.xsd"
   },
   "resources": [],
@@ -2257,8 +2257,8 @@
   "messageSources": [],
   "artifactCoordinates": {
     "artifact id": "mulesoft-test-connector",
-    "group id": "com.test.muleConnector",
-    "version": "1.0.0"
+    "group id": "34f60419-49e3-44d1-a3a6-38a2df3d971b",
+    "version": "1.0.3"
   },
   "notifications": [],
   "errors": [
