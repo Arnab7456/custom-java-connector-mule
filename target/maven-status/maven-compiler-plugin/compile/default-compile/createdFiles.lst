@@ -1,0 +1,5 @@
+org\mule\extension\test\internal\CustommuleappConnection.class
+org\mule\extension\test\internal\CustommuleappExtension.class
+org\mule\extension\test\internal\CustommuleappConfiguration.class
+org\mule\extension\test\internal\CustommuleappConnectionProvider.class
+org\mule\extension\test\internal\CustommuleappOperations.class

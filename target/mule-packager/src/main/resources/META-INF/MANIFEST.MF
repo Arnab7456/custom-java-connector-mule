@@ -1,0 +1,12 @@
+Manifest-Version: 1.0
+Created-By: Maven JAR Plugin 3.4.1
+Build-Jdk-Spec: 17
+Specification-Title: Custom-mule-app Extension
+Specification-Version: 1.0
+Specification-Vendor: MuleSoft, Inc.
+Implementation-Title: Custom-mule-app Extension
+Implementation-Version: 1.0.0
+Implementation-Vendor: MuleSoft, Inc.
+Build-Date: 2026-12-08-18:49:57
+Target-Java-Release-Version: 17
+

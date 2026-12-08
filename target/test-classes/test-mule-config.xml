@@ -1,0 +1,19 @@
+<mule xmlns="http://www.mulesoft.org/schema/mule/core"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:custom-mule-app="http://www.mulesoft.org/schema/mule/custom-mule-app"
+      xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+          http://www.mulesoft.org/schema/mule/custom-mule-app http://www.mulesoft.org/schema/mule/custom-mule-app/current/mule-custom-mule-app.xsd">
+
+    <custom-mule-app:config name="config" configId="configId">
+        <custom-mule-app:connection requiredParameter="aValue" />
+    </custom-mule-app:config>
+
+    <flow name="sayHiFlow">
+        <custom-mule-app:say-hi person="Mariano Gonzalez"/>
+    </flow>
+
+    <flow name="retrieveInfoFlow">
+        <custom-mule-app:retrieve-info config-ref="config"/>
+    </flow>
+
+</mule>
